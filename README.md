@@ -178,7 +178,7 @@ The application uses **JSON Web Token (JWT)** authentication to secure user sess
 
 ## 👨‍💻 Repository Maintainer
 
-**Yogeswarreddy Madithati**
+**Harish Vedicharla**
 
 GitHub: 
 
