@@ -103,7 +103,7 @@ HouseRent
 ### 1. Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/harishvedicharla/house-rent.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -180,7 +180,7 @@ The application uses **JSON Web Token (JWT)** authentication to secure user sess
 
 **Harish Vedicharla**
 
-GitHub: 
+GitHub: https://github.com/harishvedicharla/house-rent.git
 
 ---
 
