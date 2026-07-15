@@ -170,7 +170,7 @@ The application uses **JSON Web Token (JWT)** authentication to secure user sess
 |------|------|
 | **Vedicharla Harish** | Team Lead |
 | **Yogeswarreddy Madithati** | Team Member |
-| **Kesari Lalitha** | Team Member |
+| **Kesani Lalitha** | Team Member |
 | **Pandeti Jaswanth Varma** | Team Member |
 | **Nulaka Yeswanth** | Team Member |
 
